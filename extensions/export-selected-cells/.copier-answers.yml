@@ -1,0 +1,24 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: v4.6.2
+_src_path: gh:jupyterlab/extension-template
+advanced: false
+author_email: ''
+author_name: VIPIN
+create_claude_symlink: true
+create_gemini_symlink: true
+data_format: string
+file_extension: ''
+has_ai_rules: false
+has_binder: false
+has_settings: false
+kind: frontend
+labextension_name: export-selected-cells
+mimetype: ''
+mimetype_name: ''
+project_short_description: Export selected notebook cells as a Python file
+python_name: export_selected_cells
+repository: ''
+test: false
+viewer_name: ''
+yarn_linker: node-modules
+

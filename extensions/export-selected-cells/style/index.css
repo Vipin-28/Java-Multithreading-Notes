@@ -1,0 +1,10 @@
+@import url('base.css');
+#jp-MainLogo {
+    display: none !important;
+}
+
+.jp-ConsolePanel {
+    border-top: 1px solid var(--jp-border-color2);
+    background: var(--jp-layout-color1);
+    color: var(--jp-ui-font-color1);
+}
